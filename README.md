@@ -1,138 +1,149 @@
-<h1 align="center">Hi 👋, I'm Taddi Kumar Raj</h1>
+\<div align="center">
 
-<h3 align="center">AI & ML Student | Software Developer | Technology Enthusiast</h3>
+# Hello 👋, I'm Kumar Raj
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+Smart+Applications;Learning+Machine+Learning;Turning+Ideas+Into+Projects" alt="Typing SVG" />
-</p>
+### AI & ML Student | Aspiring AI Engineer | Software Developer
 
-<p align="center">
-  <a href="https://github.com/kumarraj0806">
-    <img src="https://komarev.com/ghpvc/?username=kumarraj0806&label=Profile%20Views&color=blue&style=flat" alt="Profile views" />
-  </a>
-</p>
+\<a href="[https://github.com/kumarraj0806](https://github.com/kumarraj0806)">
+\<img src="[https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🎓 B.Tech Computer Science and Engineering (AI & ML) student.
-- 🏫 Jawaharlal Nehru Technological University Hyderabad.
-- 💻 Interested in Artificial Intelligence, Machine Learning and Software Development.
-- 🚀 Building practical applications and exploring emerging technologies.
-- 🧠 Passionate about problem-solving and learning new technologies.
-- 🤝 Interested in collaborating on innovative projects.
+- 🎓 B.Tech CSE (AI & ML) student at **JNTUH University College of Engineering Hyderabad**.
+- 📊 Academic CGPA: **7.5/10**.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Building intelligent applications and practical software solutions.
+- 🌱 Continuously learning new technologies and improving my development skills.
+- 🎯 Aspiring AI Engineer and Software Developer.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,java" />
-</p>
-
-### Web Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
-</p>
-
-### Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### Frameworks & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode](https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode)" />
+\</p>
 
 ### Core Concepts
 
-- Data Structures and Algorithms
-- Machine Learning
+- Data Structures & Algorithms
 - Object-Oriented Programming
-
----
-
-## 🚀 Featured Projects
-
-### 1. Chintu – AI Voice Assistant
-
-An Android-based intelligent voice assistant designed to provide hands-free smartphone interaction through voice commands.
-
-**Key Features:**
-- Voice-based interaction.
-- Hands-free wake-word activation.
-- Smartphone automation.
-- Notification and SMS reading.
-- Voice-controlled device operations.
-
-**Status:** Under Development.
-
-### 2. Smart Border Surveillance
-
-A college-level project developed as part of an internal Smart India Hackathon activity.
-
-**Focus:** AI-based surveillance and smart monitoring concepts.
-
-### 3. Student Record Management System
-
-A college academic project focused on managing student records using Data Structures.
-
----
-
-## 📚 Currently Learning
-
+- Database Management Systems
 - Machine Learning
-- Advanced Python
-- Data Structures and Algorithms
 - Software Development
+- Problem Solving
+
+### Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Generative AI
 - Android Development
+- Software Engineering
+- Intelligent Voice Assistants
 
 ---
 
-## 🏆 Activities & Leadership
+## 💻 Featured Projects
 
-- Participated in an internal college-level Smart India Hackathon.
-- Coordinated technical events at college.
-- Served as Class Representative.
+### 🎙️ Chintu – AI Voice Assistant
+
+**Problem:** Smartphone users need convenient hands-free interaction and access to device features through voice commands.
+
+**Solution:**
+
+- Developing an Android-based intelligent voice assistant.
+- Implementing hands-free wake-word activation.
+- Integrating offline voice command recognition.
+- Working on notification reading and SMS assistance.
+- Building smartphone automation capabilities.
+
+**Technologies:** Android | Kotlin | Speech Recognition | Sherpa-ONNX | Git
+
+**Status:** Under Development
+
+---
+
+### 🛡️ Smart Border Surveillance
+
+**Problem:** Traditional surveillance systems can benefit from intelligent monitoring and automated analysis.
+
+**Solution:**
+
+- Developed as a college-level project.
+- Explored AI-based smart surveillance concepts.
+- Participated in an internal college-level Smart India Hackathon event.
+
+**Technologies:** AI | Machine Learning
+
+---
+
+### 📚 Student Record Management System
+
+**Problem:** Managing student information requires structured data storage and efficient operations.
+
+**Solution:**
+
+- Developed a student record management project.
+- Applied data structures to organize student information.
+- Implemented record management operations.
+
+**Technologies:** C | Data Structures
+
+---
+
+## 🎓 Education
+
+| Qualification        | Institution                                       | Achievement |
+| -------------------- | ------------------------------------------------- | ----------- |
+| B.Tech CSE (AI & ML) | JNTUH University College of Engineering Hyderabad | 7.5 CGPA    |
+| Intermediate         | Narayana Junior College                           | 80%         |
+| SSC                  | Narayana High School                              | 461/500     |
+
+---
+
+## 🌟 Leadership & Responsibilities
+
+- **Class Representative:** Representing classmates and coordinating academic communication.
+- **Technical Event Coordinator:** Coordinated multiple technical events at college.
+- **College Activities:** Participated in technical events and collaborative project activities.
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+\<div align="center">
+
+\<img src="[https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kumarraj0806\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+\<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true" />
-</p>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kumarraj0806\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/kumarraj0806">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<div align="center">
 
----
+\<a href="[https://github.com/kumarraj0806](https://github.com/kumarraj0806)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-<p align="center">
-  <b>Building. Learning. Innovating. 🚀</b>
-</p>
+\<br/>\<br/>
+
+### Building today, innovating for tomorrow! 🚀
+
+\</div>
