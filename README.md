@@ -50,19 +50,21 @@
 
 ## 💻 Featured Projects
 
-### 🎙️ Chintu – AI Voice Assistant
+###🎙️ Hilo – AI Voice Assistant
 
-**Problem:** Smartphone users need convenient hands-free interaction and access to device features through voice commands.
+**Problem:** Smartphone users need a reliable, intelligent, hands-free assistant that simplifies everyday smartphone interactions.
 
 **Solution:**
 
-- Developing an Android-based intelligent voice assistant.
-- Implementing hands-free wake-word activation.
-- Integrating offline voice command recognition.
-- Working on notification reading and SMS assistance.
-- Building smartphone automation capabilities.
+- Developing an intelligent Android-based voice assistant.
+- Implementing hands-free "Hey Hilo" wake-word activation.
+- Integrating offline speech recognition and command processing.
+- Implementing notification reading and WhatsApp message assistance.
+- Adding SMS reading and smartphone automation.
+- Developing screen-off voice activation capabilities.
+- Combining offline device operations with online AI capabilities.
 
-**Technologies:** Android | Kotlin | Speech Recognition | Sherpa-ONNX | Git
+**Technologies:** Android | Kotlin | Sherpa-ONNX | Speech Recognition | Voice Activity Detection | Git
 
 **Status:** Under Development
 
