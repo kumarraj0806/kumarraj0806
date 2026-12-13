@@ -1,98 +1,138 @@
-<h1 align="center">Hi 👋, I'm Kumar Raj</h1>
+<h1 align="center">Hi 👋, I'm Taddi Kumar Raj</h1>
 
-<h3 align="center">B.Tech CSE (Artificial Intelligence & Machine Learning) Student | Aspiring Software Developer</h3>
+<h3 align="center">AI & ML Student | Software Developer | Technology Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Interested+in+Artificial+Intelligence;Learning+Machine+Learning;Building+Software+Projects;Exploring+New+Technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+Smart+Applications;Learning+Machine+Learning;Turning+Ideas+Into+Projects" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/kumarraj0806">
+    <img src="https://komarev.com/ghpvc/?username=kumarraj0806&label=Profile%20Views&color=blue&style=flat" alt="Profile views" />
+  </a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering (AI & ML).
-- 🏫 University College of Engineering, Osmania University, Hyderabad.
-- 💡 Interested in Artificial Intelligence, Machine Learning and Software Development.
-- 🚀 Building practical projects and continuously improving my technical skills.
-- 🌱 Currently strengthening my programming, problem-solving and development skills.
-- 🤝 Interested in collaborating on innovative technology projects.
+- 🎓 B.Tech Computer Science and Engineering (AI & ML) student.
+- 🏫 Jawaharlal Nehru Technological University Hyderabad.
+- 💻 Interested in Artificial Intelligence, Machine Learning and Software Development.
+- 🚀 Building practical applications and exploring emerging technologies.
+- 🧠 Passionate about problem-solving and learning new technologies.
+- 🤝 Interested in collaborating on innovative projects.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
 ### Programming Languages
-- C
-- Python
-- Java
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,java" />
+</p>
 
 ### Web Technologies
-- HTML
-- CSS
-- JavaScript
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
+</p>
 
 ### Database
-- MySQL
 
-### Development
-- Flutter
-- Dart
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
-### Core Computer Science
-- Data Structures and Algorithms
-- Machine Learning
+### Frameworks & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter" />
+</p>
 
 ### Tools
-- Git
-- GitHub
-- Visual Studio Code
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### Core Concepts
+
+- Data Structures and Algorithms
+- Machine Learning
+- Object-Oriented Programming
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. Chintu – AI Voice Assistant
-An AI-powered voice assistant project focused on hands-free interaction, voice commands and smartphone automation.
 
-**Technologies:** Android, Kotlin, Python, Speech Recognition and AI technologies.
+An Android-based intelligent voice assistant designed to provide hands-free smartphone interaction through voice commands.
 
-*Status: Under development.*
+**Key Features:**
+- Voice-based interaction.
+- Hands-free wake-word activation.
+- Smartphone automation.
+- Notification and SMS reading.
+- Voice-controlled device operations.
+
+**Status:** Under Development.
 
 ### 2. Smart Border Surveillance
-A college-level project exploring AI-based smart surveillance concepts.
+
+A college-level project developed as part of an internal Smart India Hackathon activity.
+
+**Focus:** AI-based surveillance and smart monitoring concepts.
 
 ### 3. Student Record Management System
-A college project focused on managing student records using data structures.
+
+A college academic project focused on managing student records using Data Structures.
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Python Programming
 - Machine Learning
+- Advanced Python
 - Data Structures and Algorithms
 - Software Development
-- Git and GitHub
+- Android Development
 
 ---
 
-## 🎯 Goals
+## 🏆 Activities & Leadership
 
-- Build real-world software and AI projects.
-- Strengthen problem-solving skills.
-- Contribute to open-source projects.
-- Gain practical industry experience through internships.
-- Become a skilled software developer.
+- Participated in an internal college-level Smart India Hackathon.
+- Coordinated technical events at college.
+- Served as Class Representative.
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Statistics
 
-- GitHub: [@kumarraj0806](https://github.com/kumarraj0806)
-- Email: Available upon request.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/kumarraj0806">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <b>Always learning, always building, always improving. 🚀</b>
+  <b>Building. Learning. Innovating. 🚀</b>
 </p>
