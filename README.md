@@ -1,14 +1,14 @@
-\<div align="center">
+<div align="center">
 
 # Hello 👋, I'm Kumar Raj
 
 ### AI & ML Student | Aspiring AI Engineer | Software Developer
 
-\<a href="[https://github.com/kumarraj0806](https://github.com/kumarraj0806)">
-\<img src="[https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<a href="https://github.com/kumarraj0806">
+  <img src="https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge&logo=github" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -25,9 +25,9 @@
 
 ## 🛠️ Tech Stack
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode](https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode" />
+</p>
 
 ### Core Concepts
 
@@ -98,11 +98,11 @@
 
 ## 🎓 Education
 
-| Qualification        | Institution                                       | Achievement |
-| -------------------- | ------------------------------------------------- | ----------- |
-| B.Tech CSE (AI & ML) | JNTUH University College of Engineering Hyderabad | 7.5 CGPA    |
-| Intermediate         | Narayana Junior College                           | 80%         |
-| SSC                  | Narayana High School                              | 461/500     |
+| Qualification | Institution | Achievement |
+|---|---|---|
+| B.Tech CSE (AI & ML) | JNTUH University College of Engineering Hyderabad | 7.5 CGPA |
+| Intermediate | Narayana Junior College | 80% |
+| SSC | Narayana High School | 461/500 |
 
 ---
 
@@ -116,34 +116,36 @@
 
 ## 🔥 GitHub Contribution Streak
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kumarraj0806\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kumarraj0806\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/kumarraj0806](https://github.com/kumarraj0806)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/kumarraj0806">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 ### Building today, innovating for tomorrow! 🚀
 
-\</div>
+</div>
