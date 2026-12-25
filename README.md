@@ -1,104 +1,54 @@
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:2563eb&height=220&section=header&text=Taddi%20Kumar%20Raj&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20%7C%20Software%20Development&descAlignY=55&descSize=17" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Aspiring+AI+Engineer;Software+Developer;Passionate+Problem+Solver;Learn.+Build.+Innovate." alt="Typing SVG" />
-
-<a href="https://www.linkedin.com/in/kumarraj0806/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/kumarraj0806">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+  <img src="assets/banner.svg" alt="Taddi Kumar Raj — AI and ML, Software Development" width="100%" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/kumarraj0806/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/kumarraj0806?tab=repositories">Explore repositories</a>
 </div>
 
-## About Me
+## 01 / About me
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at JNTUH.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at JNTUH. I enjoy building practical software, exploring intelligent systems and improving my problem-solving skills.
 
-I'm passionate about building practical software solutions, exploring intelligent systems, and continuously improving my problem-solving and development skills.
+<table width="100%">
+<tr><td width="50%"><b>Education</b><br/>CSE · AI & ML<br/>JNTUH</td><td width="50%"><b>Development</b><br/>Java · Python · Web development</td></tr>
+<tr><td><b>Interests</b><br/>Applied AI · Machine Learning</td><td><b>Current focus</b><br/>Java DSA · Full-stack development</td></tr>
+</table>
 
-- Currently learning Data Structures and Algorithms using Java.
-- Exploring Artificial Intelligence and Machine Learning.
-- Interested in software engineering and full-stack development.
-- Building real-world projects and participating in hackathons.
-- Open to internship opportunities and technical collaborations.
-
-## Languages & Technologies
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,c,js" />
-
-**Web Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-
-**AI, ML & Data Science**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Databases & Development Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,androidstudio,flutter" />
-
-## Featured Project
+## 02 / Featured work
 
 ### VitalOptima
+**AI-powered hospital operations intelligence and resource optimization**
 
-**AI-Powered Hospital Operations Intelligence and Resource Optimization**
+Collaborative project developed at HackWithAditya 2026, a national-level 48-hour hackathon.
 
-A collaborative project developed during HackWithAditya 2026, a national-level 48-hour hackathon.
-
-- Hospital demand forecasting
+- Hospital demand forecasting and surge simulation
 - Bed and staff resource optimization
 - Interactive hospital operations dashboard
-- Surge simulation and operational planning
 
-**Tech Stack:** Python, Streamlit, Machine Learning, OR-Tools, SQLite
+`Python` `Streamlit` `OR-Tools` `SQLite`
 
-## Currently Learning
+## 03 / Technical toolkit
 
-- Data Structures and Algorithms in Java
-- Machine Learning and AI applications
+| Area | Technologies |
+| :--- | :--- |
+| Programming | Java, Python, C, JavaScript |
+| Web development | HTML, CSS, React |
+| AI & data | NumPy, Pandas, scikit-learn, Streamlit |
+| Databases | MySQL, SQLite |
+| Tools | Git, GitHub, VS Code, Android Studio |
+| Mobile development | Flutter (basics) |
+
+## 04 / Currently building my skills
+
+- Data Structures and Algorithms using Java
+- Applied machine learning and intelligent systems
 - Full-stack web development
-- Software development best practices
+- Software engineering and collaborative development
 
-## GitHub Statistics
+## 05 / Connect
 
-<div align="center">
+Open to internship opportunities, technical collaborations and learning from fellow developers.
 
-<img src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+[LinkedIn](https://www.linkedin.com/in/kumarraj0806/) · [GitHub repositories](https://github.com/kumarraj0806?tab=repositories)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=github_dark&hide_border=true" width="40%" />
-
-<img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=github-dark-blue&hide_border=true" width="65%" />
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kumarraj0806&theme=github-compact&hide_border=true&area=true" width="100%" />
-
-</div>
-
-## Let's Connect
-
-I'm open to internship opportunities, collaborative projects and connecting with fellow developers.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumarraj0806/)
-
-<div align="center">
-
-**Always learning. Always building.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:2563eb&height=100&section=footer" width="100%" />
-
-</div>
+---
+<div align="center"><sub>Designed to learn. Built to solve.</sub></div>
