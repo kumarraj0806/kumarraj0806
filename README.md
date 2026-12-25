@@ -1,153 +1,104 @@
+
 <div align="center">
 
-# Hello 👋, I'm Kumar Raj
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:2563eb&height=220&section=header&text=Taddi%20Kumar%20Raj&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20%7C%20Software%20Development&descAlignY=55&descSize=17" width="100%" />
 
-### AI & ML Student | Aspiring AI Engineer | Software Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Aspiring+AI+Engineer;Software+Developer;Passionate+Problem+Solver;Learn.+Build.+Innovate." alt="Typing SVG" />
 
+<a href="https://www.linkedin.com/in/kumarraj0806/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 <a href="https://github.com/kumarraj0806">
-  <img src="https://img.shields.io/badge/GITHUB-CONNECT-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
----
+## About Me
 
-## 🚀 About Me
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at JNTUH.
 
-- 🎓 B.Tech CSE (AI & ML) student at **JNTUH University College of Engineering Hyderabad**.
-- 📊 Academic CGPA: **7.5/10**.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💡 Building intelligent applications and practical software solutions.
-- 🌱 Continuously learning new technologies and improving my development skills.
-- 🎯 Aspiring AI Engineer and Software Developer.
+I'm passionate about building practical software solutions, exploring intelligent systems, and continuously improving my problem-solving and development skills.
 
----
+- Currently learning Data Structures and Algorithms using Java.
+- Exploring Artificial Intelligence and Machine Learning.
+- Interested in software engineering and full-stack development.
+- Building real-world projects and participating in hackathons.
+- Open to internship opportunities and technical collaborations.
 
-## 🛠️ Tech Stack
+## Languages & Technologies
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,js,mysql,flutter,dart,git,github,vscode" />
-</p>
+**Programming Languages**
 
-### Core Concepts
+<img src="https://skillicons.dev/icons?i=java,python,c,js" />
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Machine Learning
-- Software Development
-- Problem Solving
+**Web Development**
 
-### Areas of Interest
+<img src="https://skillicons.dev/icons?i=html,css,react" />
 
-- Artificial Intelligence & Machine Learning
-- Generative AI
-- Android Development
-- Software Engineering
-- Intelligent Voice Assistants
+**AI, ML & Data Science**
 
----
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-## 💻 Featured Projects
+**Databases & Development Tools**
 
-###🎙️ Hilo – AI Voice Assistant
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,androidstudio,flutter" />
 
-**Problem:** Smartphone users need a reliable, intelligent, hands-free assistant that simplifies everyday smartphone interactions.
+## Featured Project
 
-**Solution:**
+### VitalOptima
 
-- Developing an intelligent Android-based voice assistant.
-- Implementing hands-free "Hey Hilo" wake-word activation.
-- Integrating offline speech recognition and command processing.
-- Implementing notification reading and WhatsApp message assistance.
-- Adding SMS reading and smartphone automation.
-- Developing screen-off voice activation capabilities.
-- Combining offline device operations with online AI capabilities.
+**AI-Powered Hospital Operations Intelligence and Resource Optimization**
 
-**Technologies:** Android | Kotlin | Sherpa-ONNX | Speech Recognition | Voice Activity Detection | Git
+A collaborative project developed during HackWithAditya 2026, a national-level 48-hour hackathon.
 
-**Status:** Under Development
+- Hospital demand forecasting
+- Bed and staff resource optimization
+- Interactive hospital operations dashboard
+- Surge simulation and operational planning
 
----
+**Tech Stack:** Python, Streamlit, Machine Learning, OR-Tools, SQLite
 
-### 🛡️ Smart Border Surveillance
+## Currently Learning
 
-**Problem:** Traditional surveillance systems can benefit from intelligent monitoring and automated analysis.
+- Data Structures and Algorithms in Java
+- Machine Learning and AI applications
+- Full-stack web development
+- Software development best practices
 
-**Solution:**
-
-- Developed as a college-level project.
-- Explored AI-based smart surveillance concepts.
-- Participated in an internal college-level Smart India Hackathon event.
-
-**Technologies:** AI | Machine Learning
-
----
-
-### 📚 Student Record Management System
-
-**Problem:** Managing student information requires structured data storage and efficient operations.
-
-**Solution:**
-
-- Developed a student record management project.
-- Applied data structures to organize student information.
-- Implemented record management operations.
-
-**Technologies:** C | Data Structures
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Achievement |
-|---|---|---|
-| B.Tech CSE (AI & ML) | JNTUH University College of Engineering Hyderabad | 7.5 CGPA |
-| Intermediate | Narayana Junior College | 80% |
-| SSC | Narayana High School | 461/500 |
-
----
-
-## 🌟 Leadership & Responsibilities
-
-- **Class Representative:** Representing classmates and coordinating academic communication.
-- **Technical Event Coordinator:** Coordinated multiple technical events at college.
-- **College Activities:** Participated in technical events and collaborative project activities.
-
----
-
-## 🔥 GitHub Contribution Streak
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=github_dark&hide_border=true" width="40%" />
+
+<img src="https://streak-stats.demolab.com?user=kumarraj0806&theme=github-dark-blue&hide_border=true" width="65%" />
 
 </div>
 
----
-
-## 📊 GitHub Statistics
+## Contribution Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kumarraj0806&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumarraj0806&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kumarraj0806&theme=github-compact&hide_border=true&area=true" width="100%" />
 
 </div>
 
----
+## Let's Connect
 
-## 🤝 Connect With Me
+I'm open to internship opportunities, collaborative projects and connecting with fellow developers.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumarraj0806/)
 
 <div align="center">
 
-<a href="https://github.com/kumarraj0806">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**Always learning. Always building.**
 
-<br/><br/>
-
-### Building today, innovating for tomorrow! 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:2563eb&height=100&section=footer" width="100%" />
 
 </div>
